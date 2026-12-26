@@ -66,3 +66,8 @@ Open an [issue](../../issues) and attach the log from **Settings → Help and ab
 ## Licence
 
 FinalBurn Neo is distributed under its own licence, which does not allow commercial use; see the [upstream repository](https://github.com/finalburnneo/FBNeo/blob/master/src/license.txt). Anything built from it must respect those terms. fbn4droid is not affiliated with FinalBurn Neo, Capcom, SNK or any other rights holder.
+
+### v1.100
+- Favourites: tap the star in a game's sheet (it fills yellow with a small pop). Favourites are pinned at the start of the FinalBurn Neo list whatever the order or filter, keep the normal order among themselves, and show a small yellow star at the top left of their box.
+- Cheat menu is now an inset-aware bottom sheet with a fixed header and buttons and a list that scrolls within the free height, so nothing is cut off with cheats on, in portrait or landscape.
+- Only syntax-checked here (no Android SDK available); not compiled or run on a device.
